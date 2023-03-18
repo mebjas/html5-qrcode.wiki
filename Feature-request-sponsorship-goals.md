@@ -4,7 +4,7 @@ I work on this library outside of original work hours, it get's hard to balance 
 
 > If your feature request is not listed, please reach out to me at minhazav@gmail.com.
 
-I'd continue to support and build these features, but achieving the sponsorship goals would help speedup things.
+I'd continue to support and build these features, but achieving the sponsorship goals would help speedup things. Read more on [Why should you support html5-qrcode project by sponsoring](https://scanapp.org/blog/2023/03/04/why-should-you-support-html5-qrcode-by-sponsoring.html)
 
 -   [Goal on Ko-fi](https://ko-fi.com/minhazav/goal?g=0)
 -   [Goal on Github Dashboard](https://github.com/sponsors/mebjas/dashboard/goals)
