@@ -11,6 +11,8 @@ I'd continue to support and build these features, but achieving the sponsorship 
 
 Either of these works!
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/L3L84G0C8)
+
 ## Feature requests
 
 ### Move file selection into the camera view itself
