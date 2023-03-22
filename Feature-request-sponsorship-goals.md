@@ -11,8 +11,6 @@ I'd continue to support and build these features, but achieving the sponsorship 
 
 Either of these works!
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/L3L84G0C8)
-
 ## Feature requests
 
 ### Move file selection into the camera view itself
@@ -61,6 +59,6 @@ Same as above.
 ## Custom feature request of bug fixing you want to speed up
 Please reach out to me first at minhazav@gmail.com!
 
-<a href='https://ko-fi.com/L3L84G0C8' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/L3L84G0C8)
 
 #
