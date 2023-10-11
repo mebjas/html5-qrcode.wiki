@@ -1,6 +1,10 @@
+**Update** The author is not taking any feature requests at this point - please do not sponsor for feature requests.
+
 Hi, thanks for taking time to support me!
 
-I work on this library outside of original work hours, it get's hard to balance time between supporting this project, fixing known issues and adding new features. After struggling through bandwidth issue - I feel a nice incentive to support feature requests for this project would be via sponsorships. If you feel this project adds commercial value to your project and your project would benefit from certain feature requests listed here please support the sponsorship goal for the same.
+I work on this library outside of original work hours, it get's hard to balance time between supporting this project, fixing known issues and adding new features. After struggling through bandwidth issue - I feel a nice incentive to support feature requests for this project would be via sponsorships. 
+
+~If you feel this project adds commercial value to your project and your project would benefit from certain feature requests listed here please support the sponsorship goal for the same.~
 
 > If your feature request is not listed, please reach out to me at minhazav@gmail.com.
 
@@ -55,10 +59,3 @@ Title says it all!
 ### Add barcode generation support.
 
 Same as above.
-
-## Custom feature request of bug fixing you want to speed up
-Please reach out to me first at minhazav@gmail.com!
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/L3L84G0C8)
-
-#
