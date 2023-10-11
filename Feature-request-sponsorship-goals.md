@@ -15,7 +15,7 @@ I'd continue to support and build these features, but achieving the sponsorship 
 
 Either of these works!
 
-## Feature requests
+## Feature requests (Author not taking any FR at this point)
 
 ### Move file selection into the camera view itself
 
